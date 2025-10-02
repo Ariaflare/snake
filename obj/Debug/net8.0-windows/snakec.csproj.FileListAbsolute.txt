@@ -1,0 +1,14 @@
+D:\Code\projects\snakec#\bin\Debug\net8.0-windows\snakec.exe
+D:\Code\projects\snakec#\bin\Debug\net8.0-windows\snakec.deps.json
+D:\Code\projects\snakec#\bin\Debug\net8.0-windows\snakec.runtimeconfig.json
+D:\Code\projects\snakec#\bin\Debug\net8.0-windows\snakec.dll
+D:\Code\projects\snakec#\bin\Debug\net8.0-windows\snakec.pdb
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.AssemblyInfoInputs.cache
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.AssemblyInfo.cs
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.csproj.CoreCompileInputs.cache
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.dll
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\refint\snakec.dll
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.pdb
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\snakec.genruntimeconfig.cache
+D:\Code\projects\snakec#\obj\Debug\net8.0-windows\ref\snakec.dll
